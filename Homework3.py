@@ -1,0 +1,22 @@
+# sentence = "Python is an interesting programming language"
+# print(len(sentence))
+# print(sentence[0:10])
+# print(sentence[35:45])
+# print(sentence.replace("interesting", "powerful"))
+# print(sentence.upper())
+# print(sentence.lower())
+
+name = input("Enter your name: ")
+surname = input("Enter your surname: ")
+age = input("Enter your age: ")
+city = input("Enter your city: ")
+favortie_language = input("Enter your favorite programming language: ")
+hobby = input("Enter your hobby: ")
+
+print("========== MY PROFILE ==========")
+print(f"Name: {name} {surname}")
+print(f"Age: {age}")
+print(f"City: {city}")
+print(f"Favorite Programming Language: {favortie_language}")
+print(f"Hobby: {hobby}")
+print("================================")
